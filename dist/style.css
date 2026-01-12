@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: transparent;
+}
+
+svg {
+  display: block;
+  height: 50px;
+}
+
+#container {
+  height: 100%;
+}
+
+#upper,
+#lower {
+  border: 2px solid purple;
+  color: black;
+  font-size: 40px;
+  padding-left: 8px;
+  padding-right: 8px;
+  position: relative;
+}
+
+#sc {
+  height: auto;
+  border-radius: 8px;
+  position: relative;
+  top: 0px;
+}
+
+.scBox {
+  border: 2px solid black;
+  background-color: #ffffff60;
+  z-index: 99;
+}
+
+.sc {
+  background-color: rgb(137, 137, 197);
+  border-radius: 0 0 6px 6px;
+  padding-left: 8px;
+  font-size: 25px;
+}
+
+.sc-name,
+.name {
+  font-weight: bold;
+  border: 0px;
+}
+
+.sc-name {
+  padding-left: 4px;
+}
+
+.bilibili {
+  border: 4px solid rgb(202, 72, 144);
+}
+
+.tiktok {
+  border: 4px solid black;
+}
+
+.bilibili,
+.tiktok {
+  border-radius: 4px;
+  width: fit-content;
+  margin-bottom: 8px;
+  max-width: 100%;
+  word-break: break-all;
+  z-index: 1;
+}
+
+.bilibili::before,
+.tiktok::before {
+  height: 10px;
+  content: "";
+}
+
+.price {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  border: 0px;
+}
+
+#upperBox,
+#lowerBox {
+  position: absolute;
+  bottom: 0;
+  padding-right: 8px;
+  max-height: 100%;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
